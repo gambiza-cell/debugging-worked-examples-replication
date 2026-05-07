@@ -1,0 +1,17 @@
+use Libraries.Compute.Statistics.DataFrame
+use Libraries.Interface.Controls.Charts.BarChart
+
+DataFrame frame
+
+frame:Load("folder/accuracy_wide.csv")
+
+frame:AddSelectedColumns("controlAccuracy")
+frame:AddSelectedColumns("workedAccuracy")
+
+BarChart chart = frame:BarChart()
+
+chart:SetTitle("Average Accuracy by Condition")
+chart:SetXAxisTitle("Condition")
+chart:SetYAxisTitle("Accuracy")
+
+chart:Display()

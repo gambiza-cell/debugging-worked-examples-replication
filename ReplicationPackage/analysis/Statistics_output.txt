@@ -1,0 +1,52 @@
+REPEATED MEASURES TEST — ACCURACY
+
+Participants demonstrated significantly higher accuracy in the worked condition (M = 0.741) compared to the control condition (M = 0.519). A paired-samples t-test indicated that this difference was statistically significant, t(53) = -3.26, p = .002, Cohen’s d = 0.44. The results suggest that structured worked examples improved debugging accuracy.
+
+Interpretation:
+
+| Statistic          | Meaning                             |
+| ------------------ | ----------------------------------- |
+| p = .002           | Significant difference              |
+| M = 0.741 vs 0.519 | Worked condition performed better   |
+| Cohen’s d = 0.44   | Medium effect size                  |
+| t(53) = -3.26      | Strong repeated-measures difference |
+
+
+REPEATED MEASURES TEST — time
+
+Participants completed tasks more quickly in the worked condition (M = 53.04 seconds) compared to the control condition (M = 78.46 seconds). However, a paired-samples t-test indicated that this difference was not statistically significant, t(53) = -1.51, p = .136, Cohen’s d = 0.21.
+
+Interpretation:
+
+Statistic	Meaning
+Worked Mean = 53.04	Faster performance
+Control Mean = 78.46	Slower performance
+p = .136	Not statistically significant
+Cohen’s d = 0.21	Small effect size
+
+
+REPEATED MEASURES TEST — partial
+
+A paired-samples t-test revealed a statistically significant difference in partial solution scores between conditions, t(53) = -2.84, p = .006, Cohen’s d = 0.39. Participants achieved higher partial scores in the control condition (M = 4.37) compared to the worked condition (M = 3.61).
+
+Interpretation:
+
+Statistic	Meaning
+p = .006	Significant difference
+Control Mean > Worked Mean	Control performed better
+Cohen’s d = 0.39	Small-to-medium effect
+
+REPEATED MEASURES TEST — mental effort
+
+Participants reported slightly lower mental effort in the worked condition (M = 3.41) compared to the control condition (M = 3.65). However, a paired-samples t-test indicated that this difference was not statistically significant, t(53) = -1.59, p = .118, Cohen’s d = 0.22.
+
+Interpretation:
+
+| Statistic           | Meaning                       |
+| ------------------- | ----------------------------- |
+| Worked Mean = 3.41  | Slightly lower effort         |
+| Control Mean = 3.65 | Slightly higher effort        |
+| p = .118            | Not statistically significant |
+| Cohen’s d = 0.22    | Small effect size             |
+
+
